@@ -1,0 +1,117 @@
+.admin-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.3s ease;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: -1px;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-card {
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+}
+
+.admin-table {
+  border-radius: 8px;
+}
+
+.admin-table :global(.ant-table-cell) {
+  padding: 12px 16px !important;
+}
+
+.admin-table :global(.ant-table-thead > tr > th) {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #262626;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.admin-table :global(.ant-table-tbody > tr:hover > td) {
+  background: #fafafa;
+}
+
+.product-name-col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.product-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e6e6e6;
+}
+
+.product-modal :global(.ant-form-item-label > label) {
+  font-weight: 500;
+}
+
+.product-modal :global(.ant-input),
+.product-modal :global(.ant-input-number),
+.product-modal :global(.ant-select-selector),
+.product-modal :global(.ant-picker) {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.product-modal :global(.ant-input:focus),
+.product-modal :global(.ant-input-number-focused),
+.product-modal :global(.ant-select-focused .ant-select-selector) {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-header h1 {
+    font-size: 24px;
+  }
+
+  .admin-actions {
+    width: 100%;
+  }
+
+  .admin-actions button {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .product-name-col {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product-modal {
+    width: 100% !important;
+  }
+}

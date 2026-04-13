@@ -1,0 +1,107 @@
+.navbar {
+  background: #131921 !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: none;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 64px;
+}
+
+.navbar-logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+
+.navbar-logo:hover {
+  color: #1890ff;
+  transform: scale(1.02);
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar-menu button {
+  color: white;
+  border: none;
+  background: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  height: auto;
+  padding: 8px 16px !important;
+}
+
+.navbar-menu button:hover {
+  color: #1890ff;
+  background: rgba(24, 144, 255, 0.1);
+  transform: none;
+}
+
+.navbar-menu button.ant-btn-primary {
+  color: white;
+  background: #1890ff !important;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.navbar-menu button.ant-btn-primary:hover {
+  background: #1677dd !important;
+}
+
+.mobile-menu-btn {
+  display: none;
+  color: #1890ff !important;
+  font-size: 20px !important;
+}
+
+.mobile-menu {
+  display: none;
+  padding: 10px;
+  background: #232f3e;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu button {
+  margin-bottom: 8px;
+  color: white !important;
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #232f3e;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
