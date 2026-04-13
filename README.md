@@ -32,7 +32,7 @@ An e-commerce application built with React and Redux, featuring a product catalo
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/myth2git clone <repository-url>
 cd E-commerceAssessment
 ```
 
@@ -99,16 +99,3 @@ src/
 To add all sample products:
 1. Open browser console
 2. Copy and run the script from `BULK_ADD_TO_MOCKAPI.js`
-
-## Features Highlights
-
-✨ **Modern UI** - Clean, Amazon-inspired dark navbar with blue accents
-📱 **Mobile Responsive** - Works seamlessly on all devices
-🔍 **Advanced Filtering** - Search, category, price, rating, and stock filters
-🛒 **Cart Management** - Add/remove items, update quantities, checkout
-📦 **Product Images** - Fallback placeholder for missing images
-⚡ **Performance** - Optimized re-renders with React.memo
-
-## License
-
-This project is part of an e-commerce assessment.
