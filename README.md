@@ -2,6 +2,10 @@
 
 An e-commerce application built with React and Redux, featuring a product catalog, shopping cart, and admin panel for product management.
 
+## Live Deployment
+
+https://myth293.github.io/ecommerce-platform/
+
 ## Features
 
 ### Customer Features
@@ -32,8 +36,7 @@ An e-commerce application built with React and Redux, featuring a product catalo
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/myth2git clone <repository-url>
-cd E-commerceAssessment
+git clone https://github.com/myth293/ecommerce-platform.git
 ```
 
 2. Install dependencies:
